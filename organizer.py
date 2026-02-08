@@ -79,6 +79,7 @@ def organize_folder(folder_path):
             )
             counter += 1
 
+        print(f"Moving {file} → {category}")
         shutil.move(full_path, new_path)
         moved_count += 1
         print(f"Moved: {file} → {category}")
